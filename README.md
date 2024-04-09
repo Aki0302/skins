@@ -7,11 +7,14 @@ Cursor size: 0.75x
 
 <!----------------------------------------------------------------------------------------------------------------------------->
 
-# [Aki 3.4](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.4.osk)
-[![](https://github.com/Aki0302/skins/raw/main/images/Aki%203.4.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.4.osk)
+# [Aki 3.5](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.5.osk)
+[![](https://github.com/Aki0302/skins/raw/main/images/Aki%203.5.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.5.osk)
 
 <details>
 <summary>Previous versions</summary>
+
+## [Aki 3.4](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.4.osk)
+[![](https://github.com/Aki0302/skins/raw/main/images/Aki%203.4.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.4.osk)
 
 ## [Aki 3.3](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.3.osk)
 [![](https://github.com/Aki0302/skins/raw/main/images/Aki%203.3.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.3.osk)
