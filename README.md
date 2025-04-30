@@ -1,7 +1,7 @@
 Mixed skins.<br>
 Most elements are based on [Misaki Tobisawa](https://skins.osuck.net/skins/171?v=0).
 
-[My custom elements](https://github.com/Aki0302/skins/blob/main/elements/elements.md)<br><br><br>
+[My custom elements](https://github.com/Aki0302/skins/blob/main/elements/elements.md) (I'm not updating it anymore)<br><br><br>
 
 Cursor size: 0.75x
 
@@ -43,10 +43,26 @@ Cursor size: 0.75x
 
 <!----------------------------------------------------------------------------------------------------------------------------->
 
+# [Aki EZHDHT 1.0](https://github.com/Aki0302/skins/raw/main/skins/Aki%20EZHDHT%201.0.osk)
+[![](https://github.com/Aki0302/skins/raw/main/images/Aki%20EZHDHT%201.0.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%20EZHDHT%201.0.osk)<br><br><br>
+
+<!----------------------------------------------------------------------------------------------------------------------------->
+<!----------------------------------------------------------------------------------------------------------------------------->
+
+***
+
+<details>
+<summary>Retired skins</summary>
+
+<!----------------------------------------------------------------------------------------------------------------------------->
+
+# [Aki HD 1.0](https://github.com/Aki0302/skins/raw/main/skins/Aki%20HD%201.0.osk)
+[![](https://github.com/Aki0302/skins/raw/main/images/Aki%20HD%201.0.jpg)](https://github.com/Aki0302/skins/raw/main/skins/Aki%20HD%201.0.osk)
+
+<!----------------------------------------------------------------------------------------------------------------------------->
+
 # [Aki AR8 1.1](https://github.com/Aki0302/skins/raw/main/skins/Aki%20AR8%201.1.osk)
 [![](https://github.com/Aki0302/skins/raw/main/images/Aki%20AR8%201.1.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%20AR8%201.1.osk)
-
-I think this skin is unsuitable now. It may be updated/renamed/merged/removed soon.
 
 <details>
 <summary>Previous versions</summary>
@@ -60,15 +76,12 @@ I think this skin is unsuitable now. It may be updated/renamed/merged/removed so
 # [Aki AR8 HD 1.0](https://github.com/Aki0302/skins/raw/main/skins/Aki%20AR8%20HD%201.0.osk)
 [![](https://github.com/Aki0302/skins/raw/main/images/Aki%20AR8%20HD%201.0.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%20AR8%20HD%201.0.osk)
 
-I think this skin is unsuitable now. It may be updated/renamed/merged/removed soon.
-
 <!----------------------------------------------------------------------------------------------------------------------------->
 
 # [Aki DT 2.0](https://github.com/Aki0302/skins/raw/main/skins/Aki%20DT%202.0.osk)
 [![](https://github.com/Aki0302/skins/raw/main/images/Aki%20DT%202.0.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%20DT%202.0.osk)
 
-Followpoints appear faster.<br>
-I think this skin is unsuitable now. It may be updated/renamed/merged/removed soon.
+Followpoints appear faster.
 
 <details>
 <summary>Previous versions</summary>
@@ -81,8 +94,6 @@ I think this skin is unsuitable now. It may be updated/renamed/merged/removed so
 
 # [Aki EZ 1.2](https://github.com/Aki0302/skins/raw/main/skins/Aki%20EZ%201.2.osk)
 [![](https://github.com/Aki0302/skins/raw/main/images/Aki%20EZ%201.2.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%20EZ%201.2.osk)
-
-I think this skin is unsuitable now. It may be updated/renamed/merged/removed soon.
 
 <details>
 <summary>Previous versions</summary>
@@ -99,8 +110,7 @@ I think this skin is unsuitable now. It may be updated/renamed/merged/removed so
 # [Aki HDDTHR 2.0](https://github.com/Aki0302/skins/raw/main/skins/Aki%20HDDTHR%202.0.osk)
 [![](https://github.com/Aki0302/skins/raw/main/images/Aki%20HDDTHR%202.0.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%20HDDTHR%202.0.osk)
 
-Followpoints appear faster.<br>
-I think this skin is unsuitable now. It may be updated/renamed/merged/removed soon.
+Followpoints appear faster.
 
 <details>
 <summary>Previous versions</summary>
@@ -114,9 +124,6 @@ I think this skin is unsuitable now. It may be updated/renamed/merged/removed so
 # [Aki High AR 1.1](https://github.com/Aki0302/skins/raw/main/skins/Aki%20High%20AR%201.1.osk)
 [![](https://github.com/Aki0302/skins/raw/main/images/Aki%20High%20AR%201.1.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%20High%20AR%201.1.osk)
 
-Thin approach circle.<br>
-I think this skin is unsuitable now. It may be updated/renamed/merged/removed soon.
-
 <details>
 <summary>Previous versions</summary>
 
@@ -129,8 +136,7 @@ I think this skin is unsuitable now. It may be updated/renamed/merged/removed so
 # [Aki Low AR 3.0](https://github.com/Aki0302/skins/raw/main/skins/Aki%20Low%20AR%203.0.osk)
 [![](https://github.com/Aki0302/skins/raw/main/images/Aki%20Low%20AR%203.0.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%20Low%20AR%203.0.osk)
 
-For low gamma.<br>
-I think this skin is unsuitable now. It may be updated/renamed/merged/removed soon.
+For low gamma.
 
 <details>
 <summary>Previous versions</summary>
@@ -153,8 +159,7 @@ I think this skin is unsuitable now. It may be updated/renamed/merged/removed so
 # [Aki Low AR HD 3.1](https://github.com/Aki0302/skins/raw/main/skins/Aki%20Low%20AR%20HD%203.1.osk)
 [![](https://github.com/Aki0302/skins/raw/main/images/Aki%20Low%20AR%20HD%203.1.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%20Low%20AR%20HD%203.1.osk)
 
-For low gamma + HD.<br>
-I think this skin is unsuitable now. It may be updated/renamed/merged/removed soon.
+For low gamma + HD.
 
 <details>
 <summary>Previous versions</summary>
@@ -185,10 +190,4 @@ I think this skin is unsuitable now. It may be updated/renamed/merged/removed so
 
 Based on One Skin 3.1(blue).<br>
 It was created by [OneStar](https://osu.ppy.sh/users/11144385), but I couldn't find the download link.
-
-<!----------------------------------------------------------------------------------------------------------------------------->
-
-# [~~Aki HD 1.0~~](https://github.com/Aki0302/skins/raw/main/skins/Aki%20HD%201.0.osk)
-[![](https://github.com/Aki0302/skins/raw/main/images/Aki%20HD%201.0.jpg)](https://github.com/Aki0302/skins/raw/main/skins/Aki%20HD%201.0.osk)
-
-Currently not used.
+</details>
