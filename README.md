@@ -7,11 +7,14 @@ Cursor size: 0.75x
 
 <!----------------------------------------------------------------------------------------------------------------------------->
 
-# [Aki 3.6](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.6.osk)
-[![](https://github.com/Aki0302/skins/raw/main/images/Aki%203.6.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.6.osk)
+# [Aki 3.7](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.7.osk)
+[![](https://github.com/Aki0302/skins/raw/main/images/Aki%203.7.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.7.osk)
 
 <details>
 <summary>Previous versions</summary>
+
+## [Aki 3.6](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.6.osk)
+[![](https://github.com/Aki0302/skins/raw/main/images/Aki%203.6.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.6.osk)
 
 ## [Aki 3.5](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.5.osk)
 [![](https://github.com/Aki0302/skins/raw/main/images/Aki%203.5.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%203.5.osk)
@@ -41,12 +44,6 @@ Cursor size: 0.75x
 [![](https://github.com/Aki0302/skins/raw/main/images/Aki%200.0.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%200.0.osk)<br><br><br>
 </details>
 
-<!----------------------------------------------------------------------------------------------------------------------------->
-
-# [Aki EZHDHT 1.0](https://github.com/Aki0302/skins/raw/main/skins/Aki%20EZHDHT%201.0.osk)
-[![](https://github.com/Aki0302/skins/raw/main/images/Aki%20EZHDHT%201.0.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%20EZHDHT%201.0.osk)<br><br><br>
-
-<!----------------------------------------------------------------------------------------------------------------------------->
 <!----------------------------------------------------------------------------------------------------------------------------->
 
 ***
@@ -104,6 +101,11 @@ Followpoints appear faster.
 ## [Aki EZ 1.0](https://github.com/Aki0302/skins/raw/main/skins/Aki%20EZ%201.0.osk)
 [![](https://github.com/Aki0302/skins/raw/main/images/Aki%20EZ%201.0.jpg)](https://github.com/Aki0302/skins/raw/main/skins/Aki%20EZ%201.0.osk)
 </details>
+
+<!----------------------------------------------------------------------------------------------------------------------------->
+
+# [Aki EZHDHT 1.0](https://github.com/Aki0302/skins/raw/main/skins/Aki%20EZHDHT%201.0.osk)
+[![](https://github.com/Aki0302/skins/raw/main/images/Aki%20EZHDHT%201.0.png)](https://github.com/Aki0302/skins/raw/main/skins/Aki%20EZHDHT%201.0.osk)<br><br><br>
 
 <!----------------------------------------------------------------------------------------------------------------------------->
 
